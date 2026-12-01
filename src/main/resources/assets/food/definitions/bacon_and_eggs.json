@@ -1,0 +1,20 @@
+{
+  "item": "farmersdelight:bacon_and_eggs",
+  "invisible": [
+    "fork",
+    "held_e",
+    "held_b1",
+    "held_b6",
+    "held_e2"
+  ],
+  "sounds": {
+    "poke": "minecraft:block.cake.add_candle",
+    "pop": "minecraft:entity.slime.squish_small",
+    "run": "minecraft:block.honey_block.slide",
+    "cut": "minecraft:block.lantern.place",
+    "wipe": "minecraft:block.honey_block.slide",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

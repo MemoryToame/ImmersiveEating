@@ -1,0 +1,25 @@
+{
+  "item": "farmersdelight:chocolate_pie_slice",
+  "invisible": [
+    "fork",
+    "h_cream",
+    "h_chunk",
+    "h_shell",
+    "lump",
+    "crumb0",
+    "crumb1"
+  ],
+  "sounds": {
+    "scoop": "minecraft:block.wool.step",
+    "sink": "minecraft:block.mud.place",
+    "boing": "minecraft:block.lantern.hit",
+    "suck": "minecraft:block.honey_block.step",
+    "pop": "minecraft:block.honey_block.slide",
+    "scrape": "minecraft:item.brush.brushing.generic",
+    "slide": "minecraft:block.lantern.place",
+    "crack": "minecraft:block.sniffer_egg.crack",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "item": "farmersdelight:barbecue_stick",
+  "invisible": [
+    "oil"
+  ],
+  "sounds": {
+    "pick": "minecraft:block.bamboo_wood.hit",
+    "drip": "minecraft:block.beehive.drip",
+    "slide": "minecraft:entity.slime.squish_small",
+    "lay": "minecraft:block.bamboo_wood.hit",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

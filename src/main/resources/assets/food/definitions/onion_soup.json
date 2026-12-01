@@ -1,0 +1,22 @@
+{
+  "item": "farmersdelight:onion_soup",
+  "invisible": [
+    "spoon",
+    "spoon_soup",
+    "held_bread",
+    "held_onion",
+    "held_greens",
+    "held_leaf",
+    "drip"
+  ],
+  "sounds": {
+    "squish": "minecraft:entity.slime.squish",
+    "scoop": "minecraft:item.bottle.fill",
+    "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "drag": "minecraft:block.big_dripleaf.hit",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "slurp": "food:soup_1",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

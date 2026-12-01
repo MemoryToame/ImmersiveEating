@@ -1,0 +1,22 @@
+{
+  "item": "farmersdelight:chicken_soup",
+  "invisible": [
+    "spoon_soup",
+    "held_a",
+    "held_b",
+    "steam1",
+    "steam2",
+    "drip"
+  ],
+  "sounds": {
+    "scoop": "minecraft:item.bottle.fill",
+    "blow": "minecraft:entity.player.breath",
+    "sip": "food:soup",
+    "slurp": "food:soup_1",
+    "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "clack": "minecraft:block.bamboo_wood.hit",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

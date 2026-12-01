@@ -1,0 +1,30 @@
+{
+  "item": "farmersdelight:steak_and_potatoes",
+  "invisible": [
+    "knife",
+    "fork",
+    "h_near",
+    "h_mid",
+    "h_pa",
+    "h_far",
+    "dab",
+    "h_pb",
+    "heap",
+    "steam",
+    "juice"
+  ],
+  "sounds": {
+    "saw": "minecraft:item.brush.brushing.generic",
+    "part": "minecraft:entity.slime.squish_small",
+    "lay": "minecraft:block.lantern.place",
+    "poke": "minecraft:block.cake.add_candle",
+    "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "press": "minecraft:block.rooted_dirt.step",
+    "split": "minecraft:block.rooted_dirt.break",
+    "smear": "minecraft:block.honey_block.slide",
+    "scoop": "minecraft:block.snow.step",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "item": "farmersdelight:chicken_sandwich",
+  "invisible": [
+    "leaf"
+  ],
+  "sounds": {
+    "grab": "minecraft:block.wool.hit",
+    "tear": "minecraft:block.big_dripleaf.hit",
+    "slurp": "minecraft:item.honey_bottle.drink",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "item": "farmersdelight:mixed_salad",
+  "invisible": [
+    "fork",
+    "held_leaf",
+    "held_tomato",
+    "held_beet",
+    "held_last",
+    "bit0",
+    "bit1"
+  ],
+  "sounds": {
+    "leaf": "minecraft:block.big_dripleaf.hit",
+    "bits": "minecraft:block.grass.hit",
+    "poke": "minecraft:block.cake.add_candle",
+    "push": "minecraft:entity.slime.squish_small",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

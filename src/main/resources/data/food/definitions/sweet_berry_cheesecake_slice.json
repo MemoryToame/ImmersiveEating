@@ -1,0 +1,36 @@
+{
+  "item": "farmersdelight:sweet_berry_cheesecake_slice",
+  "invisible": [
+    "fork",
+    "h_sheet",
+    "h_r",
+    "h_l",
+    "h_pile",
+    "pile_d",
+    "crumb0",
+    "crumb1",
+    "crumb2",
+    "crumb3",
+    "crumb4",
+    "crumb5",
+    "crumb6",
+    "crumb7",
+    "crumb8",
+    "crumb9",
+    "crumb10",
+    "crumb11"
+  ],
+  "sounds": {
+    "slide": "minecraft:block.honey_block.slide",
+    "peel": "minecraft:block.honey_block.step",
+    "dense": "minecraft:block.mud.place",
+    "tap": "minecraft:block.lantern.place",
+    "crumble": "minecraft:block.packed_mud.break",
+    "crumbs": "minecraft:block.sand.step",
+    "sweep": "minecraft:item.brush.brushing.generic",
+    "press": "minecraft:block.sand.place",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

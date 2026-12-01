@@ -1,0 +1,15 @@
+{
+  "item": "farmersdelight:pasta_with_meatballs",
+  "invisible": [
+    "fork"
+  ],
+  "sounds": {
+    "twirl": "minecraft:block.honey_block.slide",
+    "slurp": "minecraft:item.honey_bottle.drink",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "poke": "minecraft:block.cake.add_candle",
+    "drip": "minecraft:block.beehive.drip",
+    "out": "minecraft:block.wood.place"
+  }
+}

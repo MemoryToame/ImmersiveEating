@@ -4,6 +4,7 @@ import com.google.gson.Gson;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
 import io.github.memorytoame.immersiveeating.neoforge.common.content.definition.FoodDefinition;
+import io.github.memorytoame.immersiveeating.neoforge.Food;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.resources.Resource;
 import net.minecraft.server.packs.resources.ResourceManager;
@@ -31,6 +32,9 @@ public class SoundJson {
                 }
 
                 ResourceLocation soundId = ResourceLocation.parse(sound_namespace);
+                if (!Food.MODID.equals(soundId.getNamespace())) {
+                    continue; // vanilla/other mods' events already exist; only our own oggs need an entry
+                }
                 String name = soundId.getPath();
 
                 addSound(root, name, soundId.toString());

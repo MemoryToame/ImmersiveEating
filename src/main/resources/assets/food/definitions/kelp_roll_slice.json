@@ -1,0 +1,19 @@
+{
+  "item": "farmersdelight:kelp_roll_slice",
+  "invisible": [
+    "kuaizi",
+    "held",
+    "grain",
+    "drip"
+  ],
+  "sounds": {
+    "turn": "minecraft:block.bamboo_wood.hit",
+    "pinch": "minecraft:block.wet_grass.step",
+    "grain": "minecraft:block.sand.hit",
+    "dip": "minecraft:item.bottle.fill",
+    "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

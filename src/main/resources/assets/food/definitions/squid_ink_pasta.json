@@ -1,0 +1,24 @@
+{
+  "item": "farmersdelight:squid_ink_pasta",
+  "invisible": [
+    "fork",
+    "h_ring",
+    "h_squid",
+    "lump"
+  ],
+  "sounds": {
+    "thread": "minecraft:entity.slime.squish_small",
+    "dig": "minecraft:block.honey_block.slide",
+    "wind": "minecraft:block.wet_grass.step",
+    "ring": "minecraft:entity.slime.squish_small",
+    "burst": "minecraft:block.slime_block.break",
+    "poke": "minecraft:block.cake.add_candle",
+    "smear": "minecraft:block.honey_block.slide",
+    "sweep": "minecraft:block.honey_block.slide",
+    "pick": "minecraft:entity.slime.squish_small",
+    "wipe": "minecraft:block.wool.step",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

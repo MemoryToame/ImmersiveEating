@@ -1,0 +1,20 @@
+{
+  "item": "farmersdelight:roasted_mutton_chops",
+  "invisible": [
+    "fork",
+    "h_tom",
+    "h_beet",
+    "h_rice"
+  ],
+  "sounds": {
+    "grab": "minecraft:block.bone_block.hit",
+    "turn": "minecraft:entity.slime.squish_small",
+    "bone": "minecraft:block.bone_block.place",
+    "slide": "minecraft:block.wood.hit",
+    "poke": "minecraft:block.cake.add_candle",
+    "scoop": "minecraft:block.snow.step",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

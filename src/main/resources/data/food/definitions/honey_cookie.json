@@ -1,0 +1,15 @@
+{
+  "item": "farmersdelight:honey_cookie",
+  "invisible": [
+    "threads",
+    "crumbs"
+  ],
+  "sounds": {
+    "pick": "minecraft:block.sand.hit",
+    "crack": "minecraft:block.sniffer_egg.crack",
+    "stretch": "minecraft:block.honey_block.slide",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

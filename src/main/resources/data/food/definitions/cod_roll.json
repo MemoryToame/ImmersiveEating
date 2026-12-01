@@ -1,0 +1,20 @@
+{
+  "item": "farmersdelight:cod_roll",
+  "invisible": [
+    "kuaizi",
+    "held",
+    "drip"
+  ],
+  "sounds": {
+    "push": "minecraft:block.slime_block.step",
+    "stir": "minecraft:entity.generic.swim",
+    "nudge": "minecraft:block.bamboo_wood.hit",
+    "pinch": "minecraft:entity.slime.squish_small",
+    "slide": "minecraft:block.honey_block.slide",
+    "dip": "minecraft:item.bottle.fill",
+    "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

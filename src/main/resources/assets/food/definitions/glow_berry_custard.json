@@ -1,0 +1,19 @@
+{
+  "item": "farmersdelight:glow_berry_custard",
+  "invisible": [
+    "spoon",
+    "load",
+    "held_berry",
+    "drip"
+  ],
+  "sounds": {
+    "press": "minecraft:entity.slime.squish_small",
+    "scoop": "minecraft:entity.slime.squish",
+    "scrape": "minecraft:item.brush.brushing.generic",
+    "drip": "minecraft:block.beehive.drip",
+    "berry": "minecraft:block.cave_vines.pick_berries",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.glass.hit"
+  }
+}

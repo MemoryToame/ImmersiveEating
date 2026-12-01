@@ -1,0 +1,19 @@
+{
+  "item": "farmersdelight:sweet_berry_cookie",
+  "invisible": [
+    "crumb0",
+    "crumb1",
+    "crumb2",
+    "crumb3",
+    "crumb4",
+    "crumb5"
+  ],
+  "sounds": {
+    "pick": "minecraft:block.sand.hit",
+    "crumbs": "minecraft:block.sand.step",
+    "dab": "minecraft:block.sand.hit",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

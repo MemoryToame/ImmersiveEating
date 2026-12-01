@@ -1,0 +1,21 @@
+{
+  "item": "farmersdelight:pasta_with_mutton_chop",
+  "invisible": [
+    "fork",
+    "fibres"
+  ],
+  "sounds": {
+    "dig": "minecraft:block.honey_block.slide",
+    "twirl": "minecraft:block.wet_grass.step",
+    "dab": "minecraft:block.honey_block.step",
+    "clink": "minecraft:block.lantern.place",
+    "grab": "minecraft:block.bone_block.hit",
+    "tear": "minecraft:block.roots.step",
+    "turn": "minecraft:entity.slime.squish_small",
+    "bone": "minecraft:block.bone_block.place",
+    "pickup": "minecraft:block.lantern.hit",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

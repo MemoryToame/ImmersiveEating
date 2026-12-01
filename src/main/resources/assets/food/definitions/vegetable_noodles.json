@@ -1,0 +1,19 @@
+{
+  "item": "farmersdelight:vegetable_noodles",
+  "invisible": [
+    "kuaizi",
+    "h4",
+    "hg"
+  ],
+  "sounds": {
+    "dig": "minecraft:block.honey_block.slide",
+    "wind": "minecraft:block.wet_grass.step",
+    "pick": "minecraft:entity.slime.squish_small",
+    "peel": "minecraft:block.honey_block.slide",
+    "slurp": "minecraft:item.honey_bottle.drink",
+    "sweep": "minecraft:block.honey_block.slide",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

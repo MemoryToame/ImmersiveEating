@@ -1,0 +1,12 @@
+{
+  "item": "farmersdelight:apple_cider",
+  "invisible": [],
+  "sounds": {
+    "swirl": "minecraft:entity.generic.swim",
+    "sip": "food:soup",
+    "gulp": "minecraft:entity.generic.drink",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.glass.hit"
+  }
+}

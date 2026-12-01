@@ -1,0 +1,15 @@
+{
+  "item": "farmersdelight:cake_slice",
+  "invisible": [
+    "fork",
+    "dent"
+  ],
+  "sounds": {
+    "poke": "minecraft:block.cake.add_candle",
+    "press": "minecraft:block.honey_block.step",
+    "tap": "minecraft:block.lantern.place",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

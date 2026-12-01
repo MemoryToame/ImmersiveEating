@@ -1,0 +1,24 @@
+{
+  "item": "farmersdelight:beef_stew",
+  "invisible": [
+    "spoon",
+    "spoon_soup",
+    "beef_a",
+    "beef_b",
+    "held_veg",
+    "held_carrot",
+    "steam1",
+    "steam2",
+    "drip"
+  ],
+  "sounds": {
+    "scoop": "minecraft:item.bottle.fill",
+    "drip": "minecraft:block.beehive.drip",
+    "blow": "minecraft:entity.player.breath",
+    "push": "minecraft:entity.slime.squish_small",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "slurp": "food:soup_1",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

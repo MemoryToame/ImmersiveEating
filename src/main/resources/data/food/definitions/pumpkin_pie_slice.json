@@ -1,0 +1,23 @@
+{
+  "item": "farmersdelight:pumpkin_pie_slice",
+  "invisible": [
+    "fork",
+    "h_tip",
+    "h_floor",
+    "dollop1",
+    "dollop2",
+    "bits"
+  ],
+  "sounds": {
+    "press": "minecraft:block.cake.add_candle",
+    "tap": "minecraft:block.lantern.place",
+    "lay": "minecraft:block.lantern.place",
+    "snap": "minecraft:block.sniffer_egg.crack",
+    "scoop": "minecraft:block.honey_block.step",
+    "pickup": "minecraft:block.lantern.hit",
+    "slide": "minecraft:block.lantern.place",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "item": "farmersdelight:baked_cod_stew",
+  "invisible": [
+    "spoon",
+    "spoon_soup",
+    "held_1",
+    "held_2",
+    "held_tomato",
+    "held_egg",
+    "flake"
+  ],
+  "sounds": {
+    "tap": "minecraft:block.decorated_pot.hit",
+    "crack": "minecraft:block.sniffer_egg.crack",
+    "scoop": "minecraft:item.bottle.fill",
+    "flake": "minecraft:block.pointed_dripstone.drip_water",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "scrape": "minecraft:item.brush.brushing.generic",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}
