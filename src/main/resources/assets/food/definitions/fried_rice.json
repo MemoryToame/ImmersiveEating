@@ -1,0 +1,22 @@
+{
+  "item": "farmersdelight:fried_rice",
+  "invisible": [
+    "spoon",
+    "g0",
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+  ],
+  "sounds": {
+    "toss": "minecraft:block.powder_snow.step",
+    "grains": "minecraft:block.sand.hit",
+    "dig": "minecraft:block.snow.step",
+    "scrape": "minecraft:item.brush.brushing.generic",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "clack": "minecraft:block.bamboo_wood.hit",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

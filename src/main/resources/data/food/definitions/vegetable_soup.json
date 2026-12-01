@@ -1,0 +1,22 @@
+{
+  "item": "farmersdelight:vegetable_soup",
+  "invisible": [
+    "spoon_soup",
+    "held_potato",
+    "held_mix",
+    "held_carrot",
+    "held_leaves",
+    "heap"
+  ],
+  "sounds": {
+    "push": "minecraft:block.big_dripleaf.hit",
+    "scoop": "minecraft:item.bottle.fill",
+    "chop": "minecraft:block.bamboo_wood.hit",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "scrape": "minecraft:item.brush.brushing.generic",
+    "sip": "food:soup",
+    "clack": "minecraft:block.bamboo_wood.place",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

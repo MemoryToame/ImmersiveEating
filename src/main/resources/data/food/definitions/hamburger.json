@@ -1,0 +1,13 @@
+{
+  "item": "farmersdelight:hamburger",
+  "invisible": [
+    "crumbs"
+  ],
+  "sounds": {
+    "squeeze": "minecraft:block.wool.hit",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "crumbs": "minecraft:block.sand.step",
+    "out": "minecraft:block.wood.place"
+  }
+}

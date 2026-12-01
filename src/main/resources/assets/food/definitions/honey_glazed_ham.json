@@ -1,0 +1,37 @@
+{
+  "item": "farmersdelight:honey_glazed_ham",
+  "invisible": [
+    "knife",
+    "fork",
+    "crack",
+    "h_near",
+    "h_mid",
+    "h_far",
+    "run",
+    "threads",
+    "drop",
+    "curtain0",
+    "curtain1",
+    "curtain2",
+    "curtain3",
+    "shard0",
+    "shard1",
+    "shard2",
+    "shard3"
+  ],
+  "sounds": {
+    "tap": "minecraft:block.calcite.hit",
+    "crack": "minecraft:entity.turtle.egg_crack",
+    "saw": "minecraft:item.brush.brushing.generic",
+    "part": "minecraft:entity.slime.squish_small",
+    "lay": "minecraft:block.lantern.place",
+    "poke": "minecraft:block.cake.add_candle",
+    "string": "minecraft:block.honey_block.slide",
+    "snap": "minecraft:block.honey_block.break",
+    "drip": "minecraft:block.beehive.drip",
+    "wipe": "minecraft:block.honey_block.slide",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

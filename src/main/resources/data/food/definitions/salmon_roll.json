@@ -1,0 +1,20 @@
+{
+  "item": "farmersdelight:salmon_roll",
+  "invisible": [
+    "kuaizi",
+    "held",
+    "drip",
+    "grain0",
+    "grain1"
+  ],
+  "sounds": {
+    "dab": "minecraft:block.slime_block.step",
+    "pinch": "minecraft:entity.slime.squish_small",
+    "grains": "minecraft:block.sand.hit",
+    "dip": "minecraft:item.bottle.fill",
+    "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

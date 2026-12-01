@@ -1,0 +1,15 @@
+{
+  "item": "farmersdelight:dumplings",
+  "invisible": [
+    "kuaizi",
+    "juice"
+  ],
+  "sounds": {
+    "out": "minecraft:block.wood.place",
+    "squish": "minecraft:entity.slime.squish_small",
+    "blow": "minecraft:entity.player.breath",
+    "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp"
+  }
+}

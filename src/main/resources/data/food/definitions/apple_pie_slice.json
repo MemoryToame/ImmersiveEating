@@ -1,0 +1,27 @@
+{
+  "item": "farmersdelight:apple_pie_slice",
+  "invisible": [
+    "fork",
+    "h1",
+    "h2",
+    "h3",
+    "h4",
+    "bits",
+    "crumb0",
+    "crumb1",
+    "crumb2"
+  ],
+  "sounds": {
+    "creak": "minecraft:block.bamboo_wood.step",
+    "snap": "minecraft:block.sniffer_egg.crack",
+    "press": "minecraft:block.cake.add_candle",
+    "slip": "minecraft:block.honey_block.slide",
+    "tap": "minecraft:block.lantern.place",
+    "lay": "minecraft:block.lantern.place",
+    "lift": "minecraft:block.sniffer_egg.crack",
+    "crumbs": "minecraft:block.sand.step",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

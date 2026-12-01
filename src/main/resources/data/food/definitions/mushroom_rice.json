@@ -1,0 +1,18 @@
+{
+  "item": "farmersdelight:mushroom_rice",
+  "invisible": [
+    "spoon",
+    "held_trench",
+    "held_cap",
+    "held_brown",
+    "grain"
+  ],
+  "sounds": {
+    "dig": "minecraft:block.snow.step",
+    "grains": "minecraft:block.sand.hit",
+    "scrape": "minecraft:item.brush.brushing.generic",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

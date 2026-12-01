@@ -1,0 +1,14 @@
+{
+  "item": "farmersdelight:hot_cocoa",
+  "invisible": [
+    "steam0",
+    "steam1",
+    "steam2"
+  ],
+  "sounds": {
+    "blow": "minecraft:entity.player.breath",
+    "sip": "minecraft:item.honey_bottle.drink",
+    "gulp": "minecraft:entity.wandering_trader.drink_milk",
+    "out": "minecraft:block.glass.hit"
+  }
+}

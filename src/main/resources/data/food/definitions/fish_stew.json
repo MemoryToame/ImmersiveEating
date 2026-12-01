@@ -1,0 +1,22 @@
+{
+  "item": "farmersdelight:fish_stew",
+  "invisible": [
+    "spoon",
+    "spoon_soup",
+    "held_head",
+    "held_mid_a",
+    "held_mid_b",
+    "held_last",
+    "drip"
+  ],
+  "sounds": {
+    "press": "minecraft:entity.slime.squish_small",
+    "scoop": "minecraft:item.bottle.fill",
+    "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "flop": "minecraft:entity.cod.flop",
+    "slurp": "food:soup_1",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

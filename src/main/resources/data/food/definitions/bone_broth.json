@@ -1,0 +1,16 @@
+{
+  "item": "farmersdelight:bone_broth",
+  "invisible": [
+    "steam1",
+    "steam2"
+  ],
+  "sounds": {
+    "clack": "minecraft:block.bone_block.place",
+    "blow": "minecraft:entity.player.breath",
+    "slurp": "food:soup_1",
+    "knock": "minecraft:block.bone_block.hit",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

@@ -1,0 +1,233 @@
+{
+	"format_version": "1.21.110",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.barbecue_stick",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [0, 3, 0]
+				},
+				{
+					"name": "leftArm",
+					"parent": "root",
+					"pivot": [9, -4.5, 6],
+					"rotation": [-90, 0, 0],
+					"cubes": [
+						{
+							"origin": [7, -15.5, 4],
+							"size": [4, 12, 4],
+							"uv": {
+								"north": {"uv": [48.5, 0.5], "uv_size": [1, 1]},
+								"east": {"uv": [48.5, 0.5], "uv_size": [1, 1]},
+								"south": {"uv": [48.5, 0.5], "uv_size": [1, 1]},
+								"west": {"uv": [48.5, 0.5], "uv_size": [1, 1]},
+								"up": {"uv": [49.5, 1.5], "uv_size": [-1, -1]},
+								"down": {"uv": [49.5, 1.5], "uv_size": [-1, -1]}
+							}
+						}
+					]
+				},
+				{
+					"name": "rightArm",
+					"parent": "root",
+					"pivot": [-9.25, -4, 6],
+					"rotation": [-90, 0, 0],
+					"cubes": [
+						{
+							"origin": [-11.25, -15, 5],
+							"size": [4, 12, 4],
+							"uv": {
+								"north": {"uv": [48.5, 0.5], "uv_size": [1, 1]},
+								"east": {"uv": [48.5, 0.5], "uv_size": [1, 1]},
+								"south": {"uv": [48.5, 0.5], "uv_size": [1, 1]},
+								"west": {"uv": [48.5, 0.5], "uv_size": [1, 1]},
+								"up": {"uv": [49.5, 1.5], "uv_size": [-1, -1]},
+								"down": {"uv": [49.5, 1.5], "uv_size": [-1, -1]}
+							}
+						}
+					]
+				},
+				{
+					"name": "camera",
+					"parent": "root",
+					"pivot": [0, 3, 0]
+				},
+				{
+					"name": "food",
+					"parent": "root",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "tray",
+					"parent": "food",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-7, -4, -7],
+							"size": [14, 2, 14],
+							"uv": {
+								"north": {"uv": [1, 11], "uv_size": [14, 2]},
+								"east": {"uv": [1, 11], "uv_size": [14, 2]},
+								"south": {"uv": [1, 11], "uv_size": [14, 2]},
+								"west": {"uv": [1, 11], "uv_size": [14, 2]},
+								"up": {"uv": [31, 15], "uv_size": [-14, -14]},
+								"down": {"uv": [31, 15], "uv_size": [-14, -14]}
+							}
+						}
+					]
+				},
+				{
+					"name": "oil",
+					"parent": "food",
+					"pivot": [-1.09251, -1.47878, 2.06315],
+					"cubes": [
+						{
+							"origin": [-1.29251, -1.67878, 1.86315],
+							"size": [0.4, 0.4, 0.4],
+							"uv": {
+								"north": {"uv": [14.5, 16.5], "uv_size": [1, 1]},
+								"east": {"uv": [14.5, 16.5], "uv_size": [1, 1]},
+								"south": {"uv": [14.5, 16.5], "uv_size": [1, 1]},
+								"west": {"uv": [14.5, 16.5], "uv_size": [1, 1]},
+								"up": {"uv": [15.5, 17.5], "uv_size": [-1, -1]},
+								"down": {"uv": [15.5, 17.5], "uv_size": [-1, -1]}
+							}
+						}
+					]
+				},
+				{
+					"name": "bbq_q",
+					"parent": "food",
+					"pivot": [0.00518, -2, -0.47287]
+				},
+				{
+					"name": "bbq",
+					"parent": "bbq_q",
+					"pivot": [-6, -0.5, -0.1],
+					"cubes": [
+						{
+							"origin": [-7.24482, -1, -0.61322],
+							"size": [14.5, 1, 1],
+							"uv": {
+								"north": {"uv": [32, 0], "uv_size": [15, 1]},
+								"east": {"uv": [36, 13], "uv_size": [1, 1]},
+								"south": {"uv": [32, 0], "uv_size": [15, 1]},
+								"west": {"uv": [36, 13], "uv_size": [1, 1]},
+								"up": {"uv": [32, 1], "uv_size": [15, 1]},
+								"down": {"uv": [32, 3], "uv_size": [15, -1]}
+							}
+						}
+					]
+				},
+				{
+					"name": "bite1",
+					"parent": "bbq",
+					"pivot": [4.5, -0.5, -0.1],
+					"cubes": [
+						{
+							"origin": [4, -2, -2.97287],
+							"size": [1, 3, 5],
+							"uv": {
+								"north": {"uv": [35, 12], "uv_size": [1, 3]},
+								"east": {"uv": [32, 3], "uv_size": [5, 3]},
+								"south": {"uv": [35, 12], "uv_size": [1, 3]},
+								"west": {"uv": [32, 3], "uv_size": [5, 3]},
+								"up": {"uv": [41, 9], "uv_size": [1, 5]},
+								"down": {"uv": [42, 14], "uv_size": [1, -5]}
+							}
+						},
+						{
+							"origin": [4, 1.0013, -2],
+							"size": [1, 1, 3],
+							"uv": {
+								"north": {"uv": [37, 13], "uv_size": [1, 1]},
+								"east": {"uv": [43, 5], "uv_size": [3, 1]},
+								"south": {"uv": [37, 13], "uv_size": [1, 1]},
+								"west": {"uv": [36, 12], "uv_size": [3, 1]},
+								"up": {"uv": [44, 6], "uv_size": [1, 3]},
+								"down": {"uv": [44, 9], "uv_size": [1, -3]}
+							}
+						}
+					]
+				},
+				{
+					"name": "bite2",
+					"parent": "bbq",
+					"pivot": [2.5, -0.5, -0.1],
+					"cubes": [
+						{
+							"origin": [1, -1.63133, -1.77208],
+							"size": [3, 3, 3],
+							"uv": {
+								"north": {"uv": [37, 3], "uv_size": [3, 3]},
+								"east": {"uv": [32, 6], "uv_size": [3, 3]},
+								"south": {"uv": [37, 3], "uv_size": [3, 3]},
+								"west": {"uv": [32, 6], "uv_size": [3, 3]},
+								"up": {"uv": [35, 6], "uv_size": [3, 3]},
+								"down": {"uv": [38, 9], "uv_size": [3, -3]}
+							}
+						}
+					]
+				},
+				{
+					"name": "bite3",
+					"parent": "bbq",
+					"pivot": [0, -0.5, -0.1],
+					"cubes": [
+						{
+							"origin": [0, -1.75, -1.25616],
+							"size": [1, 3, 3],
+							"uv": {
+								"north": {"uv": [43, 11], "uv_size": [1, 3]},
+								"east": {"uv": [41, 6], "uv_size": [3, 3]},
+								"south": {"uv": [32, 12], "uv_size": [1, 3]},
+								"west": {"uv": [41, 6], "uv_size": [3, 3]},
+								"up": {"uv": [33, 12], "uv_size": [1, 3]},
+								"down": {"uv": [34, 15], "uv_size": [1, -3]}
+							}
+						},
+						{
+							"origin": [-1, -1.2, -1.06179],
+							"size": [1, 2, 2],
+							"uv": {
+								"north": {"uv": [39, 12], "uv_size": [1, 2]},
+								"east": {"uv": [43, 3], "uv_size": [2, 2]},
+								"south": {"uv": [40, 12], "uv_size": [1, 2]},
+								"west": {"uv": [43, 9], "uv_size": [2, 2]},
+								"up": {"uv": [44, 11], "uv_size": [1, 2]},
+								"down": {"uv": [45, 5], "uv_size": [1, -2]}
+							}
+						}
+					]
+				},
+				{
+					"name": "bite4",
+					"parent": "bbq",
+					"pivot": [-2.5, -0.5, -0.1],
+					"cubes": [
+						{
+							"origin": [-4, -2, -1.25967],
+							"size": [3, 3, 3],
+							"uv": {
+								"north": {"uv": [40, 3], "uv_size": [3, 3]},
+								"east": {"uv": [32, 9], "uv_size": [3, 3]},
+								"south": {"uv": [40, 3], "uv_size": [3, 3]},
+								"west": {"uv": [32, 9], "uv_size": [3, 3]},
+								"up": {"uv": [35, 9], "uv_size": [3, 3]},
+								"down": {"uv": [38, 12], "uv_size": [3, -3]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

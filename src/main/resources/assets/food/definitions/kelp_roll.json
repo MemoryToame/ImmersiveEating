@@ -1,0 +1,24 @@
+{
+  "item": "farmersdelight:kelp_roll",
+  "invisible": [
+    "drip",
+    "soy1",
+    "soy2",
+    "soy3",
+    "grain0",
+    "grain1",
+    "grain2",
+    "grain3",
+    "grain4",
+    "grain5"
+  ],
+  "sounds": {
+    "grab": "minecraft:block.wet_grass.step",
+    "dip": "minecraft:item.bottle.fill",
+    "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "grain": "minecraft:block.sand.hit",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

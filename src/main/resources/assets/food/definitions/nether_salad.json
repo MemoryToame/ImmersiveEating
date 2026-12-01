@@ -1,0 +1,23 @@
+{
+  "item": "farmersdelight:nether_salad",
+  "invisible": [
+    "fork",
+    "held_cap",
+    "held_stem",
+    "held_b",
+    "held_j",
+    "spore0",
+    "spore1",
+    "spore2"
+  ],
+  "sounds": {
+    "touch": "minecraft:block.wart_block.hit",
+    "puff": "minecraft:block.fungus.step",
+    "poke": "minecraft:block.fungus.break",
+    "tear": "minecraft:block.roots.step",
+    "push": "minecraft:block.nether_sprouts.step",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

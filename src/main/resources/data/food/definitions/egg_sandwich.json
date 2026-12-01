@@ -1,0 +1,12 @@
+{
+  "item": "farmersdelight:egg_sandwich",
+  "invisible": [],
+  "sounds": {
+    "grab": "minecraft:block.wool.hit",
+    "squish": "minecraft:entity.slime.squish_small",
+    "push": "minecraft:block.honey_block.slide",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

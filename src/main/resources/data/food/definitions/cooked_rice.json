@@ -1,0 +1,18 @@
+{
+  "item": "farmersdelight:cooked_rice",
+  "invisible": [
+    "spoon",
+    "grain0",
+    "grain1",
+    "grain2"
+  ],
+  "sounds": {
+    "dig": "minecraft:block.snow.step",
+    "grains": "minecraft:block.sand.hit",
+    "scrape": "minecraft:item.brush.brushing.generic",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "clack": "minecraft:block.bamboo_wood.hit",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

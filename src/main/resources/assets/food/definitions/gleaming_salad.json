@@ -1,0 +1,22 @@
+{
+  "item": "farmersdelight:gleaming_salad",
+  "invisible": [
+    "fork",
+    "held_leaf",
+    "held_r",
+    "held_g",
+    "glow0",
+    "glow1",
+    "glow2",
+    "glow3"
+  ],
+  "sounds": {
+    "leaf": "minecraft:block.big_dripleaf.hit",
+    "poke": "minecraft:block.cake.add_candle",
+    "pop": "minecraft:block.cave_vines.pick_berries",
+    "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

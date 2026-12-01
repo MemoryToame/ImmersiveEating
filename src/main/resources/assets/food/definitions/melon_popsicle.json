@@ -1,0 +1,17 @@
+{
+  "item": "farmersdelight:melon_popsicle",
+  "invisible": [
+    "melt",
+    "chips"
+  ],
+  "sounds": {
+    "pick": "minecraft:block.bamboo_wood.hit",
+    "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "freeze": "minecraft:entity.player.hurt_freeze",
+    "twirl": "minecraft:block.bamboo_wood.hit",
+    "lay": "minecraft:block.bamboo_wood.hit",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

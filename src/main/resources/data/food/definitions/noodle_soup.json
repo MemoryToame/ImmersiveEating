@@ -1,0 +1,23 @@
+{
+  "item": "farmersdelight:noodle_soup",
+  "invisible": [
+    "kuaizi",
+    "held_pork",
+    "held_kelp",
+    "held_egg",
+    "held_lump",
+    "noodles",
+    "drip"
+  ],
+  "sounds": {
+    "dip": "minecraft:item.bottle.fill",
+    "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "slurp": "minecraft:item.honey_bottle.drink",
+    "pick": "minecraft:entity.slime.squish_small",
+    "kelp": "minecraft:block.wet_grass.step",
+    "drink": "food:soup_1",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

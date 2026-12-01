@@ -1,0 +1,19 @@
+{
+  "item": "farmersdelight:cabbage_rolls",
+  "invisible": [
+    "fork",
+    "held_r_near",
+    "held_r_far",
+    "held_l_near",
+    "held_l_far"
+  ],
+  "sounds": {
+    "press": "minecraft:entity.slime.squish_small",
+    "tear": "minecraft:block.big_dripleaf.hit",
+    "poke": "minecraft:block.cake.add_candle",
+    "leaf": "minecraft:block.wet_grass.step",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

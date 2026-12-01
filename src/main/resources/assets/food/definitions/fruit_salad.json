@@ -1,0 +1,27 @@
+{
+  "item": "farmersdelight:fruit_salad",
+  "invisible": [
+    "fork",
+    "held_melon",
+    "held_apple_lo",
+    "held_apple_hi",
+    "held_ba",
+    "held_bb",
+    "held_bb2",
+    "held_pump",
+    "drip",
+    "spray0",
+    "spray1",
+    "spray2"
+  ],
+  "sounds": {
+    "burst": "minecraft:entity.slime.squish",
+    "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "poke": "minecraft:block.cake.add_candle",
+    "clack": "minecraft:block.bamboo_wood.hit",
+    "drink": "minecraft:entity.generic.drink",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

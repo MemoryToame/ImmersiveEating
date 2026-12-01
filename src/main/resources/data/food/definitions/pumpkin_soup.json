@@ -1,0 +1,21 @@
+{
+  "item": "farmersdelight:pumpkin_soup",
+  "invisible": [
+    "load",
+    "tail",
+    "groove",
+    "held_pork",
+    "held_last",
+    "drop"
+  ],
+  "sounds": {
+    "drag": "minecraft:block.honey_block.slide",
+    "scoop": "minecraft:entity.slime.squish",
+    "drip": "minecraft:block.beehive.drip",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "scrape": "minecraft:item.brush.brushing.generic",
+    "clack": "minecraft:block.bamboo_wood.place",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

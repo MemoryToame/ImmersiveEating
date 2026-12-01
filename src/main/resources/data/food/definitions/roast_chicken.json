@@ -1,0 +1,15 @@
+{
+  "item": "farmersdelight:roast_chicken",
+  "invisible": [
+    "fibres"
+  ],
+  "sounds": {
+    "grab": "minecraft:entity.slime.squish_small",
+    "twist": "minecraft:block.roots.step",
+    "tear": "minecraft:block.roots.step",
+    "bone": "minecraft:block.bone_block.place",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

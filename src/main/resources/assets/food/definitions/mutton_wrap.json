@@ -1,0 +1,15 @@
+{
+  "item": "farmersdelight:mutton_wrap",
+  "invisible": [
+    "juice"
+  ],
+  "sounds": {
+    "grab": "minecraft:block.wool.hit",
+    "drip": "minecraft:block.beehive.drip",
+    "peel": "minecraft:item.armor.equip_leather",
+    "press": "minecraft:block.wool.step",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "item": "farmersdelight:stuffed_potato",
+  "invisible": [
+    "spoon",
+    "load",
+    "crumb0",
+    "crumb1",
+    "crumb2"
+  ],
+  "sounds": {
+    "press": "minecraft:entity.slime.squish_small",
+    "scoop": "minecraft:block.snow.step",
+    "crumbs": "minecraft:block.sand.hit",
+    "scrape": "minecraft:item.brush.brushing.generic",
+    "tap": "minecraft:block.lantern.place",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

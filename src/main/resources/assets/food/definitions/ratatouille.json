@@ -1,0 +1,19 @@
+{
+  "item": "farmersdelight:ratatouille",
+  "invisible": [
+    "fork",
+    "h_a",
+    "h_b",
+    "h_c",
+    "h_d",
+    "h_e"
+  ],
+  "sounds": {
+    "poke": "minecraft:entity.slime.squish_small",
+    "slide": "minecraft:block.honey_block.slide",
+    "flop": "minecraft:block.wet_grass.step",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

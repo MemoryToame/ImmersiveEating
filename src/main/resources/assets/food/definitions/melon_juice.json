@@ -1,0 +1,9 @@
+{
+  "item": "farmersdelight:melon_juice",
+  "invisible": [],
+  "sounds": {
+    "sip": "minecraft:item.honey_bottle.drink",
+    "gurgle": "minecraft:block.bubble_column.bubble_pop",
+    "out": "minecraft:block.glass.hit"
+  }
+}

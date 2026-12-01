@@ -1,0 +1,23 @@
+{
+  "item": "farmersdelight:shepherds_pie",
+  "invisible": [
+    "spoon",
+    "held_top",
+    "held_upper",
+    "held_bottom",
+    "held_r",
+    "bit0",
+    "bit1",
+    "bit2"
+  ],
+  "sounds": {
+    "crack": "minecraft:block.packed_mud.break",
+    "scoop": "minecraft:block.snow.step",
+    "crumbs": "minecraft:block.sand.hit",
+    "push": "minecraft:block.mud.step",
+    "scrape": "minecraft:item.brush.brushing.generic",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

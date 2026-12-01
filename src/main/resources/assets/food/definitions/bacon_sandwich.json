@@ -1,0 +1,13 @@
+{
+  "item": "farmersdelight:bacon_sandwich",
+  "invisible": [
+    "crumbs"
+  ],
+  "sounds": {
+    "grab": "minecraft:block.wool.hit",
+    "crumbs": "minecraft:block.sand.step",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "item": "farmersdelight:stuffed_pumpkin",
+  "invisible": [
+    "held_1",
+    "held_2",
+    "held_flesh",
+    "steam1",
+    "steam2",
+    "steam3"
+  ],
+  "sounds": {
+    "dig": "minecraft:block.snow.step",
+    "blow": "minecraft:entity.player.breath",
+    "carve": "minecraft:block.pumpkin.carve",
+    "flop": "minecraft:entity.slime.squish_small",
+    "scrape": "minecraft:item.brush.brushing.generic",
+    "clack": "minecraft:block.bamboo_wood.place",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.bamboo_wood.place"
+  }
+}

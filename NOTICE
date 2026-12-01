@@ -9,3 +9,23 @@ src/main/resources/assets/food/animations/
 src/main/resources/assets/food/textures/
 
 See LICENSE-ASSETS.
+
+Exception - Farmer's Delight models:
+The geometry and textures below are derived from Display Delight by jkvin114
+(https://github.com/jkvin114/display-delight-neoforge), licensed under LGPL-3.0,
+and remain under LGPL-3.0 (not CC BY-NC-ND 4.0). Changes: block models converted
+to GeckoLib geometry, split into bones/pieces, textures merged into one atlas,
+utensils and effect cubes added.
+
+src/main/resources/assets/food/geo/{dumplings,chicken_soup,pasta_with_meatballs,hamburger,cake_slice,hot_cocoa}.geo.json
+src/main/resources/assets/food/textures/item/{dumplings,chicken_soup,pasta_with_meatballs,hamburger,cake_slice,hot_cocoa}.png
+src/main/resources/assets/food/geo/{cooked_rice,fried_rice,mushroom_rice,beef_stew,vegetable_soup,fish_stew,pumpkin_soup,baked_cod_stew,onion_soup}.geo.json
+src/main/resources/assets/food/textures/item/{cooked_rice,fried_rice,mushroom_rice,beef_stew,vegetable_soup,fish_stew,pumpkin_soup,baked_cod_stew,onion_soup}.png
+src/main/resources/assets/food/geo/{bone_broth,apple_cider,melon_juice,glow_berry_custard,stuffed_pumpkin,shepherds_pie,stuffed_potato,noodle_soup}.geo.json
+src/main/resources/assets/food/textures/item/{bone_broth,apple_cider,melon_juice,glow_berry_custard,stuffed_pumpkin,shepherds_pie,stuffed_potato,noodle_soup}.png
+src/main/resources/assets/food/geo/{fruit_salad,mixed_salad,nether_salad,gleaming_salad,bacon_and_eggs,ratatouille,grilled_salmon,salmon_roll,cod_roll,kelp_roll_slice}.geo.json
+src/main/resources/assets/food/textures/item/{fruit_salad,mixed_salad,nether_salad,gleaming_salad,bacon_and_eggs,ratatouille,grilled_salmon,salmon_roll,cod_roll,kelp_roll_slice}.png
+src/main/resources/assets/food/geo/{vegetable_noodles,squid_ink_pasta,pasta_with_mutton_chop,steak_and_potatoes,honey_glazed_ham,cabbage_rolls,apple_pie_slice,sweet_berry_cheesecake_slice,chocolate_pie_slice,pumpkin_pie_slice}.geo.json
+src/main/resources/assets/food/textures/item/{vegetable_noodles,squid_ink_pasta,pasta_with_mutton_chop,steak_and_potatoes,honey_glazed_ham,cabbage_rolls,apple_pie_slice,sweet_berry_cheesecake_slice,chocolate_pie_slice,pumpkin_pie_slice}.png
+src/main/resources/assets/food/geo/{chicken_sandwich,melon_popsicle,barbecue_stick,sweet_berry_cookie,honey_cookie,egg_sandwich,bacon_sandwich,mutton_wrap,kelp_roll,roasted_mutton_chops,roast_chicken}.geo.json
+src/main/resources/assets/food/textures/item/{chicken_sandwich,melon_popsicle,barbecue_stick,sweet_berry_cookie,honey_cookie,egg_sandwich,bacon_sandwich,mutton_wrap,kelp_roll,roasted_mutton_chops,roast_chicken}.png

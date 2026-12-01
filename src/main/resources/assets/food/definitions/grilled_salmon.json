@@ -1,0 +1,23 @@
+{
+  "item": "farmersdelight:grilled_salmon",
+  "invisible": [
+    "fork",
+    "held_f3",
+    "held_f0",
+    "held_mid",
+    "held_on",
+    "held_b",
+    "drip"
+  ],
+  "sounds": {
+    "flake": "minecraft:entity.slime.squish_small",
+    "poke": "minecraft:block.cake.add_candle",
+    "drag": "minecraft:block.honey_block.slide",
+    "leaf": "minecraft:block.big_dripleaf.hit",
+    "dip": "minecraft:item.bottle.fill",
+    "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "eating": "minecraft:entity.generic.eat",
+    "burp": "minecraft:entity.player.burp",
+    "out": "minecraft:block.wood.place"
+  }
+}
