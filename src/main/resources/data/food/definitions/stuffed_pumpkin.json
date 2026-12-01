@@ -1,8 +1,8 @@
 {
   "item": "farmersdelight:stuffed_pumpkin",
   "invisible": [
-    "load",
-    "held_end",
+    "held_1",
+    "held_2",
     "held_flesh",
     "steam1",
     "steam2",

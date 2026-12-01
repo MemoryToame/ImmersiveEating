@@ -309,7 +309,7 @@
 				{
 					"name": "scoop1",
 					"parent": "pie",
-					"pivot": [-1.75, 1, 0.75],
+					"pivot": [-1.75, -2, 0.75],
 					"cubes": [
 						{
 							"origin": [-3, -2, -0.5],
@@ -328,7 +328,7 @@
 				{
 					"name": "scoop2",
 					"parent": "pie",
-					"pivot": [0.75, 1, -0.5],
+					"pivot": [0.75, -2, -0.5],
 					"cubes": [
 						{
 							"origin": [-0.5, -2, -3],

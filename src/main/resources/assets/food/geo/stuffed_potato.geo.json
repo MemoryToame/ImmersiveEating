@@ -331,7 +331,7 @@
 				{
 					"name": "fill_near",
 					"parent": "potato",
-					"pivot": [0, -1, 1],
+					"pivot": [0, -2, 1],
 					"cubes": [
 						{
 							"origin": [-1.5, -2, 0],
@@ -348,7 +348,7 @@
 				{
 					"name": "fill_far",
 					"parent": "potato",
-					"pivot": [0, -1, -1],
+					"pivot": [0, -2, -1],
 					"cubes": [
 						{
 							"origin": [-1.5, -2, -2],

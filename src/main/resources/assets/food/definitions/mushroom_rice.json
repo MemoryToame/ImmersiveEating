@@ -2,7 +2,7 @@
   "item": "farmersdelight:mushroom_rice",
   "invisible": [
     "spoon",
-    "load",
+    "held_trench",
     "held_cap",
     "held_brown",
     "grain"

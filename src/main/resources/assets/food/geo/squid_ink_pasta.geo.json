@@ -526,23 +526,69 @@
 					]
 				},
 				{
-					"name": "heap_q",
+					"name": "heap0_q",
 					"parent": "food",
 					"pivot": [0, -3, 1.15485]
 				},
 				{
-					"name": "heap",
-					"parent": "heap_q",
-					"pivot": [0, -3, 0.2],
+					"name": "heap0",
+					"parent": "heap0_q",
+					"pivot": [3.33333, -3, 0],
+					"cubes": [
+						{
+							"origin": [1.66667, -3, -5],
+							"size": [3.33333, 2, 10],
+							"uv": {
+								"north": {"uv": [8.66667, 44], "uv_size": [3.33333, 1]},
+								"east": {"uv": [2, 44], "uv_size": [10, 1]},
+								"south": {"uv": [2, 34], "uv_size": [3.33333, 1]},
+								"west": {"uv": [20, 44], "uv_size": [10, 1]},
+								"up": {"uv": [46, 46], "uv_size": [-10, -10]}
+							}
+						}
+					]
+				},
+				{
+					"name": "heap1_q",
+					"parent": "food",
+					"pivot": [0, -3, 1.15485]
+				},
+				{
+					"name": "heap1",
+					"parent": "heap1_q",
+					"pivot": [0, -3, 0],
+					"cubes": [
+						{
+							"origin": [-1.66667, -3, -5],
+							"size": [3.33333, 2, 10],
+							"uv": {
+								"north": {"uv": [5.33333, 44], "uv_size": [3.33333, 1]},
+								"east": {"uv": [2, 44], "uv_size": [10, 1]},
+								"south": {"uv": [5.33333, 34], "uv_size": [3.33333, 1]},
+								"west": {"uv": [2, 44], "uv_size": [10, 1]},
+								"up": {"uv": [46, 46], "uv_size": [-10, -10]}
+							}
+						}
+					]
+				},
+				{
+					"name": "heap2_q",
+					"parent": "food",
+					"pivot": [0, -3, 1.15485]
+				},
+				{
+					"name": "heap2",
+					"parent": "heap2_q",
+					"pivot": [-3.33333, -3, 0],
 					"cubes": [
 						{
 							"origin": [-5, -3, -5],
-							"size": [10, 2, 10],
+							"size": [3.33333, 2, 10],
 							"uv": {
-								"north": {"uv": [2, 44], "uv_size": [10, 1]},
+								"north": {"uv": [2, 44], "uv_size": [3.33333, 1]},
 								"east": {"uv": [20, 34], "uv_size": [10, 1]},
-								"south": {"uv": [2, 34], "uv_size": [10, 1]},
-								"west": {"uv": [20, 44], "uv_size": [10, 1]},
+								"south": {"uv": [8.66667, 34], "uv_size": [3.33333, 1]},
+								"west": {"uv": [2, 44], "uv_size": [10, 1]},
 								"up": {"uv": [46, 46], "uv_size": [-10, -10]}
 							}
 						}

@@ -6,6 +6,7 @@
   "sounds": {
     "pick": "minecraft:block.bamboo_wood.hit",
     "drip": "minecraft:block.beehive.drip",
+    "toss": "minecraft:entity.player.attack.sweep",
     "slide": "minecraft:entity.slime.squish_small",
     "lay": "minecraft:block.bamboo_wood.hit",
     "eating": "minecraft:entity.generic.eat",

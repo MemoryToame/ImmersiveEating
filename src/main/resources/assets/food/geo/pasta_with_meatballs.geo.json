@@ -7,8 +7,8 @@
 				"texture_width": 64,
 				"texture_height": 64,
 				"visible_bounds_width": 3,
-				"visible_bounds_height": 2.5,
-				"visible_bounds_offset": [0, 0.75, 0]
+				"visible_bounds_height": 3,
+				"visible_bounds_offset": [0, 0.5, 0]
 			},
 			"bones": [
 				{
@@ -422,7 +422,7 @@
 				{
 					"name": "pasta_far_l",
 					"parent": "pasta_far_l_q",
-					"pivot": [0, -1.4, -2],
+					"pivot": [2.5, -2, -2.5],
 					"cubes": [
 						{
 							"origin": [0, -2, -5],
@@ -445,7 +445,7 @@
 				{
 					"name": "pasta_far_r",
 					"parent": "pasta_far_r_q",
-					"pivot": [0, -1.4, -2],
+					"pivot": [-2.5, -2, -2.5],
 					"cubes": [
 						{
 							"origin": [-5, -2, -5],
@@ -468,7 +468,7 @@
 				{
 					"name": "pasta_near_l",
 					"parent": "pasta_near_l_q",
-					"pivot": [2.5, -1.4, 2.5],
+					"pivot": [2.5, -2, 2.5],
 					"cubes": [
 						{
 							"origin": [0, -2, 0],
@@ -491,7 +491,7 @@
 				{
 					"name": "pasta_near_r",
 					"parent": "pasta_near_r_q",
-					"pivot": [-2.5, -1.4, 2.5],
+					"pivot": [-2.5, -2, 2.5],
 					"cubes": [
 						{
 							"origin": [-5, -2, 0],

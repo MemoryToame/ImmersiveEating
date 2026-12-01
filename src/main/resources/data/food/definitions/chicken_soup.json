@@ -4,6 +4,7 @@
     "spoon_soup",
     "held_a",
     "held_b",
+    "held_c",
     "steam1",
     "steam2",
     "drip"
@@ -14,6 +15,7 @@
     "sip": "food:soup",
     "slurp": "food:soup_1",
     "drip": "minecraft:block.pointed_dripstone.drip_water",
+    "push": "minecraft:entity.slime.squish_small",
     "eating": "minecraft:entity.generic.eat",
     "burp": "minecraft:entity.player.burp",
     "clack": "minecraft:block.bamboo_wood.hit",

@@ -12,6 +12,7 @@
     "scrape": "minecraft:item.brush.brushing.generic",
     "drip": "minecraft:block.beehive.drip",
     "berry": "minecraft:block.cave_vines.pick_berries",
+    "slurp": "minecraft:item.honey_bottle.drink",
     "eating": "minecraft:entity.generic.eat",
     "burp": "minecraft:entity.player.burp",
     "out": "minecraft:block.glass.hit"

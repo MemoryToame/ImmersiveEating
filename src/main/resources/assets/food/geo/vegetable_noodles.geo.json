@@ -6,9 +6,9 @@
 				"identifier": "geometry.vegetable_noodles",
 				"texture_width": 64,
 				"texture_height": 64,
-				"visible_bounds_width": 3,
-				"visible_bounds_height": 2.5,
-				"visible_bounds_offset": [0, 0.75, 0]
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 3,
+				"visible_bounds_offset": [0, 0.5, 0]
 			},
 			"bones": [
 				{
@@ -250,23 +250,69 @@
 					]
 				},
 				{
-					"name": "heap_q",
+					"name": "heap0_q",
 					"parent": "food",
 					"pivot": [0, -3, 0.83291]
 				},
 				{
-					"name": "heap",
-					"parent": "heap_q",
-					"pivot": [-0.2, -3, 1.6],
+					"name": "heap0",
+					"parent": "heap0_q",
+					"pivot": [3.33333, -3, 0],
+					"cubes": [
+						{
+							"origin": [1.66667, -3, -5],
+							"size": [3.33333, 2, 10],
+							"uv": {
+								"north": {"uv": [52, 12], "uv_size": [10, 1]},
+								"east": {"uv": [52, 12], "uv_size": [10, 1]},
+								"south": {"uv": [52, 2], "uv_size": [10, 1]},
+								"west": {"uv": [34, 2], "uv_size": [10, 1]},
+								"up": {"uv": [12, 30], "uv_size": [-10, -10]}
+							}
+						}
+					]
+				},
+				{
+					"name": "heap1_q",
+					"parent": "food",
+					"pivot": [0, -3, 0.83291]
+				},
+				{
+					"name": "heap1",
+					"parent": "heap1_q",
+					"pivot": [0, -3, 0],
+					"cubes": [
+						{
+							"origin": [-1.66667, -3, -5],
+							"size": [3.33333, 2, 10],
+							"uv": {
+								"north": {"uv": [52, 12], "uv_size": [10, 1]},
+								"east": {"uv": [52, 12], "uv_size": [10, 1]},
+								"south": {"uv": [52, 2], "uv_size": [10, 1]},
+								"west": {"uv": [52, 12], "uv_size": [10, 1]},
+								"up": {"uv": [12, 30], "uv_size": [-10, -10]}
+							}
+						}
+					]
+				},
+				{
+					"name": "heap2_q",
+					"parent": "food",
+					"pivot": [0, -3, 0.83291]
+				},
+				{
+					"name": "heap2",
+					"parent": "heap2_q",
+					"pivot": [-3.33333, -3, 0],
 					"cubes": [
 						{
 							"origin": [-5, -3, -5],
-							"size": [10, 2, 10],
+							"size": [3.33333, 2, 10],
 							"uv": {
 								"north": {"uv": [52, 12], "uv_size": [10, 1]},
 								"east": {"uv": [34, 12], "uv_size": [10, 0.75]},
 								"south": {"uv": [52, 2], "uv_size": [10, 1]},
-								"west": {"uv": [34, 2], "uv_size": [10, 1]},
+								"west": {"uv": [52, 12], "uv_size": [10, 1]},
 								"up": {"uv": [12, 30], "uv_size": [-10, -10]}
 							}
 						}

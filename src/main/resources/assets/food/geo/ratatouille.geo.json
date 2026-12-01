@@ -6,9 +6,9 @@
 				"identifier": "geometry.ratatouille",
 				"texture_width": 64,
 				"texture_height": 64,
-				"visible_bounds_width": 3,
-				"visible_bounds_height": 2.5,
-				"visible_bounds_offset": [0, 0.75, 0]
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 3,
+				"visible_bounds_offset": [0, 0.5, 0]
 			},
 			"bones": [
 				{
@@ -293,17 +293,17 @@
 					"name": "h_c",
 					"parent": "fork",
 					"pivot": [-8.44354, 1.10116, -1.24904],
-					"rotation": [-56.30993, 55.9397, -51.17578]
+					"rotation": [-1.71836, 6.83973, -0.2047]
 				},
 				{
 					"name": "h_c_3",
 					"parent": "h_c",
-					"pivot": [-7.27881, 0.02591, -1.23966],
+					"pivot": [-6.38288, 0.90293, -0.95773],
 					"cubes": [
 						{
-							"origin": [-8.50056, -0.02452, -3.23966],
+							"origin": [-7.60464, 0.8525, -2.95773],
 							"size": [1, 4, 4],
-							"pivot": [-7.95056, 1.47548, -0.73966],
+							"pivot": [-7.05464, 2.3525, -0.45773],
 							"rotation": [0, 0, -45],
 							"uv": {
 								"north": {"uv": [4, 14], "uv_size": [1, 4]},
@@ -319,12 +319,12 @@
 				{
 					"name": "h_c_4",
 					"parent": "h_c",
-					"pivot": [-5.77881, 0.02591, -1.23966],
+					"pivot": [-4.88288, 0.90293, -0.95773],
 					"cubes": [
 						{
-							"origin": [-7.00056, -0.02452, -3.23966],
+							"origin": [-6.10464, 0.8525, -2.95773],
 							"size": [1, 4, 4],
-							"pivot": [-6.45056, 1.47548, -0.73966],
+							"pivot": [-5.55464, 2.3525, -0.45773],
 							"rotation": [0, 0, -45],
 							"uv": {
 								"north": {"uv": [6, 14], "uv_size": [1, 4]},
