@@ -250,76 +250,6 @@
 					]
 				},
 				{
-					"name": "pork",
-					"parent": "food",
-					"pivot": [1, -0.5, -1.5],
-					"cubes": [
-						{
-							"origin": [0, -1, -2.5],
-							"size": [2, 1, 2],
-							"uv": {
-								"north": {"uv": [6, 5], "uv_size": [2, 1]},
-								"east": {"uv": [7, 6], "uv_size": [2, 1]},
-								"south": {"uv": [7, 7], "uv_size": [2, 1]},
-								"west": {"uv": [3, 8], "uv_size": [2, 1]},
-								"up": {"uv": [3, 6], "uv_size": [2, 2]}
-							}
-						}
-					]
-				},
-				{
-					"name": "egg",
-					"parent": "food",
-					"pivot": [-1.5, -0.4, 1],
-					"cubes": [
-						{
-							"origin": [-2.5, -1, 0],
-							"size": [2, 1.2, 2],
-							"uv": {
-								"north": {"uv": [5, 7], "uv_size": [2, 1]},
-								"east": {"uv": [8, 5], "uv_size": [2, 1]},
-								"south": {"uv": [5, 6], "uv_size": [2, 1]},
-								"west": {"uv": [9, 0], "uv_size": [2, 1]},
-								"up": {"uv": [5, 6], "uv_size": [2, 2]}
-							}
-						}
-					]
-				},
-				{
-					"name": "kelp_up",
-					"parent": "food",
-					"pivot": [1.5, 0.94975, 3.66726],
-					"cubes": [
-						{
-							"origin": [0, 6.5, -3.25],
-							"size": [3, 2.5, 0],
-							"pivot": [8, -4, -8],
-							"rotation": [-45, 0, 0],
-							"uv": {
-								"north": {"uv": [0, 6], "uv_size": [3, 2.5]},
-								"south": {"uv": [6, 0], "uv_size": [3, 2.5]}
-							}
-						}
-					]
-				},
-				{
-					"name": "kelp_low",
-					"parent": "food",
-					"pivot": [1.5, -0.81802, 1.89949],
-					"cubes": [
-						{
-							"origin": [0, 4, -3.25],
-							"size": [3, 2.5, 0],
-							"pivot": [8, -4, -8],
-							"rotation": [-45, 0, 0],
-							"uv": {
-								"north": {"uv": [0, 8.5], "uv_size": [3, 2.5]},
-								"south": {"uv": [6, 2.5], "uv_size": [3, 2.5]}
-							}
-						}
-					]
-				},
-				{
 					"name": "kuaizi",
 					"parent": "food",
 					"pivot": [-7.8731, 2.12741, 3.94569],
@@ -1064,6 +994,96 @@
 								"west": {"uv": [34.5, 16.5], "uv_size": [1, 1]},
 								"up": {"uv": [35.5, 17.5], "uv_size": [-1, -1]},
 								"down": {"uv": [35.5, 17.5], "uv_size": [-1, -1]}
+							}
+						}
+					]
+				},
+				{
+					"name": "egg_q",
+					"parent": "food",
+					"pivot": [-1.5, -1, 1]
+				},
+				{
+					"name": "egg",
+					"parent": "egg_q",
+					"pivot": [-1.5, -0.4, 1],
+					"cubes": [
+						{
+							"origin": [-2.5, -1, 0],
+							"size": [2, 1.2, 2],
+							"uv": {
+								"north": {"uv": [5, 7], "uv_size": [2, 1]},
+								"east": {"uv": [8, 5], "uv_size": [2, 1]},
+								"south": {"uv": [5, 6], "uv_size": [2, 1]},
+								"west": {"uv": [9, 0], "uv_size": [2, 1]},
+								"up": {"uv": [5, 6], "uv_size": [2, 2]}
+							}
+						}
+					]
+				},
+				{
+					"name": "kelp_low_q",
+					"parent": "food",
+					"pivot": [1.5, -1.7019, 1.89949]
+				},
+				{
+					"name": "kelp_low",
+					"parent": "kelp_low_q",
+					"pivot": [1.5, -0.81802, 1.89949],
+					"cubes": [
+						{
+							"origin": [0, 4, -3.25],
+							"size": [3, 2.5, 0],
+							"pivot": [8, -4, -8],
+							"rotation": [-45, 0, 0],
+							"uv": {
+								"north": {"uv": [0, 8.5], "uv_size": [3, 2.5]},
+								"south": {"uv": [6, 2.5], "uv_size": [3, 2.5]}
+							}
+						}
+					]
+				},
+				{
+					"name": "kelp_up_q",
+					"parent": "food",
+					"pivot": [1.5, 0.06586, 3.66726]
+				},
+				{
+					"name": "kelp_up",
+					"parent": "kelp_up_q",
+					"pivot": [1.5, 0.94975, 3.66726],
+					"cubes": [
+						{
+							"origin": [0, 6.5, -3.25],
+							"size": [3, 2.5, 0],
+							"pivot": [8, -4, -8],
+							"rotation": [-45, 0, 0],
+							"uv": {
+								"north": {"uv": [0, 6], "uv_size": [3, 2.5]},
+								"south": {"uv": [6, 0], "uv_size": [3, 2.5]}
+							}
+						}
+					]
+				},
+				{
+					"name": "pork_q",
+					"parent": "food",
+					"pivot": [1, -1, -1.5]
+				},
+				{
+					"name": "pork",
+					"parent": "pork_q",
+					"pivot": [1, -0.5, -1.5],
+					"cubes": [
+						{
+							"origin": [0, -1, -2.5],
+							"size": [2, 1, 2],
+							"uv": {
+								"north": {"uv": [6, 5], "uv_size": [2, 1]},
+								"east": {"uv": [7, 6], "uv_size": [2, 1]},
+								"south": {"uv": [7, 7], "uv_size": [2, 1]},
+								"west": {"uv": [3, 8], "uv_size": [2, 1]},
+								"up": {"uv": [3, 6], "uv_size": [2, 2]}
 							}
 						}
 					]

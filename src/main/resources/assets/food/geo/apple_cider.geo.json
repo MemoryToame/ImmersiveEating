@@ -593,8 +593,13 @@
 					]
 				},
 				{
-					"name": "apple",
+					"name": "apple_q",
 					"parent": "food",
+					"pivot": [1.5, 5, 0]
+				},
+				{
+					"name": "apple",
+					"parent": "apple_q",
 					"pivot": [2.5, 5, 0],
 					"cubes": [
 						{

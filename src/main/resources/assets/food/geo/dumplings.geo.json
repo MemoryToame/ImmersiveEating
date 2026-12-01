@@ -7,8 +7,8 @@
 				"texture_width": 64,
 				"texture_height": 64,
 				"visible_bounds_width": 3,
-				"visible_bounds_height": 4,
-				"visible_bounds_offset": [0, 0, 0]
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
 			},
 			"bones": [
 				{
@@ -99,8 +99,13 @@
 					]
 				},
 				{
-					"name": "jiaozi1",
+					"name": "jiaozi1_q",
 					"parent": "food",
+					"pivot": [2.5, -1.5, 2.5]
+				},
+				{
+					"name": "jiaozi1",
+					"parent": "jiaozi1_q",
 					"pivot": [2.5, -1.5, 2.5],
 					"cubes": [
 						{
@@ -137,8 +142,13 @@
 					]
 				},
 				{
-					"name": "jiaozi2",
+					"name": "jiaozi2_q",
 					"parent": "food",
+					"pivot": [-2.5, -1.5, -2.5]
+				},
+				{
+					"name": "jiaozi2",
+					"parent": "jiaozi2_q",
 					"pivot": [-2.5, -1.5, -2.5],
 					"cubes": [
 						{

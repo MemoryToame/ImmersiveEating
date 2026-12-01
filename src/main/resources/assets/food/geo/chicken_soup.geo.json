@@ -145,8 +145,13 @@
 					]
 				},
 				{
-					"name": "chicken_a",
+					"name": "chicken_a_q",
 					"parent": "food",
+					"pivot": [1, -2, -1.5]
+				},
+				{
+					"name": "chicken_a",
+					"parent": "chicken_a_q",
 					"pivot": [1, -1, -1.5],
 					"cubes": [
 						{
@@ -164,8 +169,13 @@
 					]
 				},
 				{
-					"name": "chicken_b",
+					"name": "chicken_b_q",
 					"parent": "food",
+					"pivot": [-1.42388, -2, 1.11732]
+				},
+				{
+					"name": "chicken_b",
+					"parent": "chicken_b_q",
 					"pivot": [-1.5, -1, 1.5],
 					"cubes": [
 						{
@@ -185,27 +195,13 @@
 					]
 				},
 				{
-					"name": "veg_green",
+					"name": "veg_carrot_q",
 					"parent": "food",
-					"pivot": [1.75, -1, 1.25],
-					"cubes": [
-						{
-							"origin": [1, -2, 0.5],
-							"size": [1.5, 2, 1.5],
-							"uv": {
-								"north": {"uv": [0, 8], "uv_size": [1, 1]},
-								"east": {"uv": [2, 9], "uv_size": [1, 1]},
-								"south": {"uv": [9, 2], "uv_size": [1, 1]},
-								"west": {"uv": [5, 8], "uv_size": [1, 1]},
-								"up": {"uv": [8, 5], "uv_size": [1, 1]},
-								"down": {"uv": [6, 9], "uv_size": [1, -1]}
-							}
-						}
-					]
+					"pivot": [-1.75, -2, -1.75]
 				},
 				{
 					"name": "veg_carrot",
-					"parent": "food",
+					"parent": "veg_carrot_q",
 					"pivot": [-1.75, -1, -1.75],
 					"cubes": [
 						{
@@ -223,8 +219,37 @@
 					]
 				},
 				{
-					"name": "spoon",
+					"name": "veg_green_q",
 					"parent": "food",
+					"pivot": [1.75, -2, 1.25]
+				},
+				{
+					"name": "veg_green",
+					"parent": "veg_green_q",
+					"pivot": [1.75, -1, 1.25],
+					"cubes": [
+						{
+							"origin": [1, -2, 0.5],
+							"size": [1.5, 2, 1.5],
+							"uv": {
+								"north": {"uv": [0, 8], "uv_size": [1, 1]},
+								"east": {"uv": [2, 9], "uv_size": [1, 1]},
+								"south": {"uv": [9, 2], "uv_size": [1, 1]},
+								"west": {"uv": [5, 8], "uv_size": [1, 1]},
+								"up": {"uv": [8, 5], "uv_size": [1, 1]},
+								"down": {"uv": [6, 9], "uv_size": [1, -1]}
+							}
+						}
+					]
+				},
+				{
+					"name": "spoon_q",
+					"parent": "food",
+					"pivot": [-0.2, -2.82338, 2.41483]
+				},
+				{
+					"name": "spoon",
+					"parent": "spoon_q",
 					"pivot": [-0.2, 3.25141, 3.5911],
 					"rotation": [61.89373, 0, 0],
 					"cubes": [

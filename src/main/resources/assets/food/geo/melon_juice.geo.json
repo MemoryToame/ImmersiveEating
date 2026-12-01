@@ -625,8 +625,13 @@
 					]
 				},
 				{
-					"name": "straw",
+					"name": "straw_q",
 					"parent": "food",
+					"pivot": [-1.51305, -2.31377, 0]
+				},
+				{
+					"name": "straw",
+					"parent": "straw_q",
 					"pivot": [-4, 10, 0],
 					"rotation": [67.71441, -90, 0],
 					"cubes": [

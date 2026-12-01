@@ -236,87 +236,6 @@
 					]
 				},
 				{
-					"name": "beef",
-					"parent": "food",
-					"pivot": [-1.34253, 0.23567, 2],
-					"cubes": [
-						{
-							"origin": [-2, 0, 1],
-							"size": [3, 2, 2],
-							"pivot": [1, -1.5, 0],
-							"rotation": [0, 0, -22.5],
-							"uv": {
-								"north": {"uv": [29, 6], "uv_size": [3, 2]},
-								"east": {"uv": [7, 4], "uv_size": [2, -2]},
-								"south": {"uv": [29, 9], "uv_size": [3, 2]},
-								"west": {"uv": [7, 4], "uv_size": [2, -2]},
-								"up": {"uv": [11, 3], "uv_size": [-3, -2]}
-							}
-						}
-					]
-				},
-				{
-					"name": "carrot",
-					"parent": "food",
-					"pivot": [1.5, -0.5, 1],
-					"cubes": [
-						{
-							"origin": [0, -1.5, 0],
-							"size": [3, 2, 2],
-							"pivot": [1.5, -0.5, 1],
-							"rotation": [0, 0, 22.5],
-							"uv": {
-								"north": {"uv": [11, 5], "uv_size": [3, -2]},
-								"east": {"uv": [28, 12], "uv_size": [2, 2]},
-								"south": {"uv": [12, 2], "uv_size": [3, -2]},
-								"west": {"uv": [30, 11], "uv_size": [2, 2]},
-								"up": {"uv": [37, 4], "uv_size": [-3, -2]},
-								"down": {"uv": [30, 16], "uv_size": [-6, 0]}
-							}
-						}
-					]
-				},
-				{
-					"name": "potato",
-					"parent": "food",
-					"pivot": [1.5, -1.5, -1.5],
-					"cubes": [
-						{
-							"origin": [0, -2.5, -3],
-							"size": [3, 2, 3],
-							"pivot": [1.5, -1.5, -1.5],
-							"rotation": [22.5, 0, 0],
-							"uv": {
-								"north": {"uv": [0, 9], "uv_size": [3, 1]},
-								"east": {"uv": [0, 10], "uv_size": [1, -1]},
-								"south": {"uv": [0, 10], "uv_size": [3, 1]},
-								"west": {"uv": [0, 10], "uv_size": [1, -1]},
-								"up": {"uv": [3, 11], "uv_size": [-3, -1]},
-								"down": {"uv": [3, 11], "uv_size": [-3, -1]}
-							}
-						}
-					]
-				},
-				{
-					"name": "carrot2",
-					"parent": "food",
-					"pivot": [-2, -0.5, -1.5],
-					"cubes": [
-						{
-							"origin": [-3, -1.5, -2.5],
-							"size": [2, 2, 2],
-							"uv": {
-								"north": {"uv": [12, 4], "uv_size": [2, -2]},
-								"east": {"uv": [28, 12], "uv_size": [2, 2]},
-								"south": {"uv": [13, 2], "uv_size": [2, -2]},
-								"west": {"uv": [30, 11], "uv_size": [2, 2]},
-								"up": {"uv": [35, 5], "uv_size": [-2, -2]},
-								"down": {"uv": [30, 16], "uv_size": [-4, 0]}
-							}
-						}
-					]
-				},
-				{
 					"name": "spoon",
 					"parent": "food",
 					"pivot": [-4.35479, 0.96441, 0.2],
@@ -554,6 +473,107 @@
 								"west": {"uv": [62.5, 16.5], "uv_size": [1, 1]},
 								"up": {"uv": [63.5, 17.5], "uv_size": [-1, -1]},
 								"down": {"uv": [63.5, 17.5], "uv_size": [-1, -1]}
+							}
+						}
+					]
+				},
+				{
+					"name": "beef_q",
+					"parent": "food",
+					"pivot": [0.07874, -2.9979, -0.13425]
+				},
+				{
+					"name": "beef",
+					"parent": "beef_q",
+					"pivot": [-1.34253, 0.23567, 2],
+					"cubes": [
+						{
+							"origin": [-2, 0, 1],
+							"size": [3, 2, 2],
+							"pivot": [1, -1.5, 0],
+							"rotation": [0, 0, -22.5],
+							"uv": {
+								"north": {"uv": [29, 6], "uv_size": [3, 2]},
+								"east": {"uv": [7, 4], "uv_size": [2, -2]},
+								"south": {"uv": [29, 9], "uv_size": [3, 2]},
+								"west": {"uv": [7, 4], "uv_size": [2, -2]},
+								"up": {"uv": [11, 3], "uv_size": [-3, -2]}
+							}
+						}
+					]
+				},
+				{
+					"name": "carrot_q",
+					"parent": "food",
+					"pivot": [0.07874, -2.9979, -0.13425]
+				},
+				{
+					"name": "carrot",
+					"parent": "carrot_q",
+					"pivot": [1.5, -0.5, 1],
+					"cubes": [
+						{
+							"origin": [0, -1.5, 0],
+							"size": [3, 2, 2],
+							"pivot": [1.5, -0.5, 1],
+							"rotation": [0, 0, 22.5],
+							"uv": {
+								"north": {"uv": [11, 5], "uv_size": [3, -2]},
+								"east": {"uv": [28, 12], "uv_size": [2, 2]},
+								"south": {"uv": [12, 2], "uv_size": [3, -2]},
+								"west": {"uv": [30, 11], "uv_size": [2, 2]},
+								"up": {"uv": [37, 4], "uv_size": [-3, -2]},
+								"down": {"uv": [30, 16], "uv_size": [-6, 0]}
+							}
+						}
+					]
+				},
+				{
+					"name": "potato_q",
+					"parent": "food",
+					"pivot": [0.07874, -2.9979, -0.13425]
+				},
+				{
+					"name": "potato",
+					"parent": "potato_q",
+					"pivot": [1.5, -1.5, -1.5],
+					"cubes": [
+						{
+							"origin": [0, -2.5, -3],
+							"size": [3, 2, 3],
+							"pivot": [1.5, -1.5, -1.5],
+							"rotation": [22.5, 0, 0],
+							"uv": {
+								"north": {"uv": [0, 9], "uv_size": [3, 1]},
+								"east": {"uv": [0, 10], "uv_size": [1, -1]},
+								"south": {"uv": [0, 10], "uv_size": [3, 1]},
+								"west": {"uv": [0, 10], "uv_size": [1, -1]},
+								"up": {"uv": [3, 11], "uv_size": [-3, -1]},
+								"down": {"uv": [3, 11], "uv_size": [-3, -1]}
+							}
+						}
+					]
+				},
+				{
+					"name": "carrot2_q",
+					"parent": "food",
+					"pivot": [-2, -1.5, -1.5]
+				},
+				{
+					"name": "carrot2",
+					"parent": "carrot2_q",
+					"pivot": [-2, -0.5, -1.5],
+					"cubes": [
+						{
+							"origin": [-3, -1.5, -2.5],
+							"size": [2, 2, 2],
+							"uv": {
+								"north": {"uv": [12, 4], "uv_size": [2, -2]},
+								"east": {"uv": [28, 12], "uv_size": [2, 2]},
+								"south": {"uv": [13, 2], "uv_size": [2, -2]},
+								"west": {"uv": [30, 11], "uv_size": [2, 2]},
+								"up": {"uv": [35, 5], "uv_size": [-2, -2]},
+								"down": {"uv": [30, 16], "uv_size": [-4, 0]}
 							}
 						}
 					]

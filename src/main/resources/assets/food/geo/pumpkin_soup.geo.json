@@ -236,46 +236,51 @@
 					]
 				},
 				{
-					"name": "pork",
+					"name": "groove",
 					"parent": "food",
-					"pivot": [2, -0.25, -0.5],
+					"pivot": [2.2, -0.5, -1.25],
 					"cubes": [
 						{
-							"origin": [1.5, -0.5, -1.5],
-							"size": [1, 0.5, 2],
+							"origin": [-1.8, -0.5, -1.65],
+							"size": [4, 0.07, 0.8],
 							"uv": {
-								"north": {"uv": [70, 7], "uv_size": [1, 1]},
-								"east": {"uv": [71, 5], "uv_size": [2, 1]},
-								"south": {"uv": [69, 8], "uv_size": [1, 1]},
-								"west": {"uv": [70, 7], "uv_size": [2, 1]},
-								"up": {"uv": [71, 4], "uv_size": [1, 2]},
-								"down": {"uv": [64, 10], "uv_size": [1, -2]}
+								"north": {"uv": [64.5, 32.5], "uv_size": [1, 1]},
+								"east": {"uv": [64.5, 32.5], "uv_size": [1, 1]},
+								"south": {"uv": [64.5, 32.5], "uv_size": [1, 1]},
+								"west": {"uv": [64.5, 32.5], "uv_size": [1, 1]},
+								"up": {"uv": [65.5, 33.5], "uv_size": [-1, -1]},
+								"down": {"uv": [65.5, 33.5], "uv_size": [-1, -1]}
 							}
 						}
 					]
 				},
 				{
-					"name": "pork2",
+					"name": "drop",
 					"parent": "food",
-					"pivot": [-2, -0.5, 1.5],
+					"pivot": [0.41226, 0.72688, 0.07586],
 					"cubes": [
 						{
-							"origin": [-2.5, -1, 1],
-							"size": [1, 1, 1],
+							"origin": [0.11226, 0.42688, -0.22414],
+							"size": [0.6, 0.6, 0.6],
 							"uv": {
-								"north": {"uv": [71, 6], "uv_size": [1, 1]},
-								"east": {"uv": [65, 8], "uv_size": [1, 1]},
-								"south": {"uv": [71, 2], "uv_size": [1, 1]},
-								"west": {"uv": [65, 8], "uv_size": [1, 1]},
-								"up": {"uv": [72, 5], "uv_size": [1, 1]},
-								"down": {"uv": [72, 5], "uv_size": [1, -1]}
+								"north": {"uv": [62.5, 32.5], "uv_size": [1, 1]},
+								"east": {"uv": [62.5, 32.5], "uv_size": [1, 1]},
+								"south": {"uv": [62.5, 32.5], "uv_size": [1, 1]},
+								"west": {"uv": [62.5, 32.5], "uv_size": [1, 1]},
+								"up": {"uv": [63.5, 33.5], "uv_size": [-1, -1]},
+								"down": {"uv": [63.5, 33.5], "uv_size": [-1, -1]}
 							}
 						}
 					]
+				},
+				{
+					"name": "chunk_q",
+					"parent": "food",
+					"pivot": [-1.10992, -1.89365, -1]
 				},
 				{
 					"name": "chunk",
-					"parent": "food",
+					"parent": "chunk_q",
 					"pivot": [-1.10992, -0.39574, -1],
 					"cubes": [
 						{
@@ -295,8 +300,61 @@
 					]
 				},
 				{
-					"name": "spoon",
+					"name": "pork_q",
 					"parent": "food",
+					"pivot": [2, -0.5, -0.5]
+				},
+				{
+					"name": "pork",
+					"parent": "pork_q",
+					"pivot": [2, -0.25, -0.5],
+					"cubes": [
+						{
+							"origin": [1.5, -0.5, -1.5],
+							"size": [1, 0.5, 2],
+							"uv": {
+								"north": {"uv": [70, 7], "uv_size": [1, 1]},
+								"east": {"uv": [71, 5], "uv_size": [2, 1]},
+								"south": {"uv": [69, 8], "uv_size": [1, 1]},
+								"west": {"uv": [70, 7], "uv_size": [2, 1]},
+								"up": {"uv": [71, 4], "uv_size": [1, 2]},
+								"down": {"uv": [64, 10], "uv_size": [1, -2]}
+							}
+						}
+					]
+				},
+				{
+					"name": "pork2_q",
+					"parent": "food",
+					"pivot": [-2, -1, 1.5]
+				},
+				{
+					"name": "pork2",
+					"parent": "pork2_q",
+					"pivot": [-2, -0.5, 1.5],
+					"cubes": [
+						{
+							"origin": [-2.5, -1, 1],
+							"size": [1, 1, 1],
+							"uv": {
+								"north": {"uv": [71, 6], "uv_size": [1, 1]},
+								"east": {"uv": [65, 8], "uv_size": [1, 1]},
+								"south": {"uv": [71, 2], "uv_size": [1, 1]},
+								"west": {"uv": [65, 8], "uv_size": [1, 1]},
+								"up": {"uv": [72, 5], "uv_size": [1, 1]},
+								"down": {"uv": [72, 5], "uv_size": [1, -1]}
+							}
+						}
+					]
+				},
+				{
+					"name": "spoon_q",
+					"parent": "food",
+					"pivot": [-0.2, -2.82338, 2.41483]
+				},
+				{
+					"name": "spoon",
+					"parent": "spoon_q",
 					"pivot": [-0.2, 3.25141, 3.5911],
 					"rotation": [61.89373, 0, 0],
 					"cubes": [
@@ -450,44 +508,6 @@
 								"west": {"uv": [35, 0], "uv_size": [3, 2]},
 								"up": {"uv": [38, 5], "uv_size": [-3, -3]},
 								"down": {"uv": [16, 21], "uv_size": [3, -4]}
-							}
-						}
-					]
-				},
-				{
-					"name": "groove",
-					"parent": "food",
-					"pivot": [2.2, -0.5, -1.25],
-					"cubes": [
-						{
-							"origin": [-1.8, -0.5, -1.65],
-							"size": [4, 0.07, 0.8],
-							"uv": {
-								"north": {"uv": [64.5, 32.5], "uv_size": [1, 1]},
-								"east": {"uv": [64.5, 32.5], "uv_size": [1, 1]},
-								"south": {"uv": [64.5, 32.5], "uv_size": [1, 1]},
-								"west": {"uv": [64.5, 32.5], "uv_size": [1, 1]},
-								"up": {"uv": [65.5, 33.5], "uv_size": [-1, -1]},
-								"down": {"uv": [65.5, 33.5], "uv_size": [-1, -1]}
-							}
-						}
-					]
-				},
-				{
-					"name": "drop",
-					"parent": "food",
-					"pivot": [0.41226, 0.72688, 0.07586],
-					"cubes": [
-						{
-							"origin": [0.11226, 0.42688, -0.22414],
-							"size": [0.6, 0.6, 0.6],
-							"uv": {
-								"north": {"uv": [62.5, 32.5], "uv_size": [1, 1]},
-								"east": {"uv": [62.5, 32.5], "uv_size": [1, 1]},
-								"south": {"uv": [62.5, 32.5], "uv_size": [1, 1]},
-								"west": {"uv": [62.5, 32.5], "uv_size": [1, 1]},
-								"up": {"uv": [63.5, 33.5], "uv_size": [-1, -1]},
-								"down": {"uv": [63.5, 33.5], "uv_size": [-1, -1]}
 							}
 						}
 					]
